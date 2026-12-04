@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{FE7822CD-01E4-5757-8427-7C8948F6816B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{7F730E3D-8E1D-5331-996A-B65A30FAB718}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{E93769B2-9D99-5A16-9BF6-702BF7C499CA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\labs\lab08_camera\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\labs\lab08_camera\starter\shaders\scene.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab08_camera\starter\shaders\scene.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab08_camera\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

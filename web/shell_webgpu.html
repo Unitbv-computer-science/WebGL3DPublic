@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebGL3D - WebGPU</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #1a1a1f; }
+    /* Canvas-ul ocupa toata pagina; GLFW il redimensioneaza, WebGPU deseneaza in el odata cu fereastra. */
+    #canvas { display: block; width: 100vw; height: 100vh; outline: none; }
+    #status { position: fixed; left: 12px; bottom: 12px; color: #ccc; font: 14px sans-serif; }
+    #errors { position: fixed; left: 12px; right: 12px; bottom: 12px; max-height: 40vh; overflow: auto;
+              margin: 0; padding: 8px 12px; background: rgba(120, 0, 0, 0.85); color: #fff;
+              font: 13px/1.4 monospace; white-space: pre-wrap; display: none; }
+  </style>
+</head>
+<body>
+  <!-- tabindex: canvas-ul primeste tastatura; oncontextmenu: click dreapta e folosit de camera -->
+  <canvas id="canvas" tabindex="-1" oncontextmenu="event.preventDefault()"></canvas>
+  <div id="status">Se incarca...</div>
+  <pre id="errors"></pre>
+  <script>
+    const statusEl = document.getElementById('status');
+    const errorsEl = document.getElementById('errors');
+    function showError(text) {
+      errorsEl.style.display = 'block';
+      errorsEl.textContent += text + '\n';
+    }
+    if (!navigator.gpu) {
+      showError('Browserul nu suporta WebGPU. Folositi Chrome sau Edge 113+, Firefox 141+ (Windows) sau Safari 26+, ' +
+                'iar pagina trebuie deschisa de pe localhost sau https.');
+    }
+    var Module = {
+      canvas: document.getElementById('canvas'),
+      print: (text) => console.log(text),
+      // Mesajele [eroare] din engine (compilare shadere, erori WebGL) apar si pe pagina.
+      printErr: (text) => {
+        console.error(text);
+        if (text.startsWith('[eroare]')) showError(text);
+      },
+      setStatus: (text) => { statusEl.textContent = text; statusEl.style.display = text ? 'block' : 'none'; },
+      onAbort: (what) => showError('Aplicatia s-a oprit: ' + what),
+    };
+    window.addEventListener('error', (e) => showError(e.message));
+  </script>
+  {{{ SCRIPT }}}
+</body>
+</html>

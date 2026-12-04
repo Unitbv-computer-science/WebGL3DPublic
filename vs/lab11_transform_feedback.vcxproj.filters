@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{D71A8CA9-7AE5-5DF9-B277-2098799614F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{1F466B48-6F37-51FF-AF27-5B7834282D82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{063A9855-A5BC-5D88-8D4A-12AF69CD6C16}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\labs\lab11_transform_feedback\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\render.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\render.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\update.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\update.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab11_transform_feedback\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>
