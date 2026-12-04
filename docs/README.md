@@ -23,3 +23,7 @@ clonarea, compilarea, salvarea lucrului și actualizările.
 | 12 | [Laborator 12 – Framebuffer și post-procesare](../labs/lab12_framebuffers/README.md) |
 | 13 | [Laborator 13 – WebGPU 1: primul triunghi](../labs/lab13_webgpu_triangle/README.md) |
 | 14 | [Laborator 14 – WebGPU 2: cub 3D texturat](../labs/lab14_webgpu_cube/README.md) |
+
+## Proiect
+
+Temele de proiect, cerințele comune și punctajul sunt în [PROIECTE.md](PROIECTE.md).
