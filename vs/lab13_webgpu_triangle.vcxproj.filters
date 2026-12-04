@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{E794EAB9-D011-5A50-A42B-EF5E0CD390BF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{E973617B-0240-54DD-9F53-5041EE01A253}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{E24CACEC-14C9-52F7-B4DD-0D092A1D0EB5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\labs\lab13_webgpu_triangle\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\labs\lab13_webgpu_triangle\starter\shaders\first.wgsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab13_webgpu_triangle\starter\shaders\scene.wgsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab13_webgpu_triangle\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

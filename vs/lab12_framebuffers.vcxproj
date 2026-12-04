@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generat de tools/generate_vs.py. Nu editati de mana. -->
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{03388DB2-5D8A-5966-9152-8F78C28E2864}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+    <ProjectName>lab12_framebuffers</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <LabTarget>lab12_framebuffers</LabTarget>
+  </PropertyGroup>
+  <Import Project="WebGL3D.props" />
+  <ItemGroup>
+    <ClCompile Include="..\labs\lab12_framebuffers\starter\main.cpp" />
+    <None Include="..\labs\lab12_framebuffers\starter\shaders\fullscreen.vert" />
+    <None Include="..\labs\lab12_framebuffers\starter\shaders\post.frag" />
+    <None Include="..\labs\lab12_framebuffers\starter\shaders\scene.frag" />
+    <None Include="..\labs\lab12_framebuffers\starter\shaders\scene.vert" />
+    <None Include="..\labs\lab12_framebuffers\README.md" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

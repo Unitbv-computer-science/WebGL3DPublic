@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generat de tools/generate_vs.py. Nu editati de mana. -->
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{A519ABD2-5E6C-5DB9-9015-5D6DC232B72A}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+    <ProjectName>lab11_transform_feedback</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <LabTarget>lab11_transform_feedback</LabTarget>
+  </PropertyGroup>
+  <Import Project="WebGL3D.props" />
+  <ItemGroup>
+    <ClCompile Include="..\labs\lab11_transform_feedback\starter\main.cpp" />
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\render.frag" />
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\render.vert" />
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\update.frag" />
+    <None Include="..\labs\lab11_transform_feedback\starter\shaders\update.vert" />
+    <None Include="..\labs\lab11_transform_feedback\README.md" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

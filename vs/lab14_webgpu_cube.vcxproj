@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generat de tools/generate_vs.py. Nu editati de mana. -->
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{B7E92B69-D52A-59E4-8FF2-2BC40E87116E}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+    <ProjectName>lab14_webgpu_cube</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <LabTarget>lab14_webgpu_cube</LabTarget>
+  </PropertyGroup>
+  <Import Project="WebGL3D.props" />
+  <ItemGroup>
+    <ClCompile Include="..\labs\lab14_webgpu_cube\starter\main.cpp" />
+    <None Include="..\labs\lab14_webgpu_cube\starter\shaders\scene.wgsl" />
+    <None Include="..\labs\lab14_webgpu_cube\README.md" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{A6069603-2E5C-52DE-8E14-59A2F19C36AE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{87377657-15F9-58B3-A726-0A194FEC7C2E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{B60BDBD0-628A-5831-B5C0-0D84694E4D83}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\labs\lab01_hello\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\labs\lab01_hello\starter\shaders\point.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab01_hello\starter\shaders\point.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\labs\lab01_hello\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+# Fiecare laborator are un folder "starter" (scheletul pentru studenti) si,
+# in repository-ul privat, un folder "solution" (rezolvarea).
+webgl_add_lab_pair(lab01_hello)
+webgl_add_lab_pair(lab02_uniforms)
+webgl_add_lab_pair(lab03_attributes)
+webgl_add_lab_pair(lab04_indices)
+webgl_add_lab_pair(lab05_textures)
+webgl_add_lab_pair(lab06_atlas)
+webgl_add_lab_pair(lab07_instancing)
+webgl_add_lab_pair(lab08_camera)
+webgl_add_lab_pair(lab09_lighting_obj)
+webgl_add_lab_pair(lab10_ubo_lights)
+webgl_add_lab_pair(lab11_transform_feedback)
+webgl_add_lab_pair(lab12_framebuffers)
+webgl_add_webgpu_lab_pair(lab13_webgpu_triangle)
+webgl_add_webgpu_lab_pair(lab14_webgpu_cube)

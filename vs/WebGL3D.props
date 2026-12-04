@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Setari comune pentru proiectele din vs/ (generate de tools/generate_vs.py).
+  Proiectele sunt de tip Makefile: Visual Studio nu compileaza el codul, ci apeleaza
+  tools/vs_build.ps1 (CMake + Ninja + Emscripten). F5 / Ctrl+F5 deschide pagina in browser cu emrun.
+  Debug foloseste preset-ul CMake "web", Release preset-ul "web-release".
+-->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <WebGL3DRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..'))</WebGL3DRoot>
+    <WebPreset Condition="'$(Configuration)' == 'Release'">web-release</WebPreset>
+    <WebPreset Condition="'$(WebPreset)' == ''">web</WebPreset>
+    <WebBuildDir>$(WebGL3DRoot)\build\$(WebPreset)</WebBuildDir>
+    <!-- EMSDK si EMSDK_PYTHON: din mediu sau, daca Visual Studio a pornit inainte de
+         "emsdk activate latest" (permanent), direct din registry. -->
+    <EmsdkDir>$(EMSDK)</EmsdkDir>
+    <EmsdkDir Condition="'$(EmsdkDir)' == ''">$([MSBuild]::GetRegistryValue('HKEY_CURRENT_USER\Environment', 'EMSDK'))</EmsdkDir>
+    <EmsdkDir Condition="'$(EmsdkDir)' == ''">$([MSBuild]::GetRegistryValue('HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Environment', 'EMSDK'))</EmsdkDir>
+    <EmsdkDir Condition="'$(EmsdkDir)' == ''">C:\emsdk</EmsdkDir>
+    <EmsdkPython>$(EMSDK_PYTHON)</EmsdkPython>
+    <EmsdkPython Condition="'$(EmsdkPython)' == ''">$([MSBuild]::GetRegistryValue('HKEY_CURRENT_USER\Environment', 'EMSDK_PYTHON'))</EmsdkPython>
+    <EmsdkPython Condition="'$(EmsdkPython)' == ''">$([MSBuild]::GetRegistryValue('HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Environment', 'EMSDK_PYTHON'))</EmsdkPython>
+    <EmsdkPython Condition="'$(EmsdkPython)' == ''">python</EmsdkPython>
+    <EmscriptenRoot>$(EmsdkDir)\upstream\emscripten</EmscriptenRoot>
+    <WebBuildScript>powershell -NoProfile -ExecutionPolicy Bypass -File "$(WebGL3DRoot)\tools\vs_build.ps1" -Preset $(WebPreset) -Target $(LabTarget) -Emsdk "$(EmsdkDir)"</WebBuildScript>
+
+    <!-- Build / Rebuild / Clean -->
+    <NMakeBuildCommandLine>$(WebBuildScript) -Action Build</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(WebBuildScript) -Action Rebuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(WebBuildScript) -Action Clean</NMakeCleanCommandLine>
+    <NMakeOutput>$(WebBuildDir)\bin\$(LabTarget).html</NMakeOutput>
+
+    <!-- IntelliSense: aceleasi headere si definitii ca la compilarea cu emcc. -->
+    <NMakeIncludeSearchPath>$(WebGL3DRoot)\engine\include;$(WebGL3DRoot)\engine\webgpu\include;$(EmscriptenRoot)\cache\ports\emdawnwebgpu\emdawnwebgpu_pkg\webgpu\include;$(EmscriptenRoot)\cache\ports\emdawnwebgpu\emdawnwebgpu_pkg\webgpu_cpp\include;$(EmscriptenRoot)\cache\ports\contrib.glfw3\include;$(EmscriptenRoot)\cache\ports\contrib.glfw3\external;$(WebBuildDir)\_deps\glm-src;$(WebBuildDir)\_deps\imgui-src;$(WebBuildDir)\_deps\imgui-src\backends;$(WebBuildDir)\_deps\stb-src;$(EmscriptenRoot)\cache\sysroot\include</NMakeIncludeSearchPath>
+    <NMakePreprocessorDefinitions>__EMSCRIPTEN__;WEBGL3D_WITH_IMGUI=1;WEBGL3D_LAB_DIR="/lab";WEBGL3D_RESOURCE_DIR="/resources";GLM_ENABLE_EXPERIMENTAL;GLFW_INCLUDE_NONE</NMakePreprocessorDefinitions>
+    <AdditionalOptions>/std:c++20</AdditionalOptions>
+
+    <!-- F5 / Ctrl+F5: emrun porneste un server local si deschide pagina in browserul implicit.
+         Serverul se opreste cand inchideti fereastra emrun (sau Shift+F5). -->
+    <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
+    <LocalDebuggerCommand>$(EmsdkPython)</LocalDebuggerCommand>
+    <LocalDebuggerCommandArguments>"$(EmscriptenRoot)\emrun.py" --no_emrun_detect "$(NMakeOutput)"</LocalDebuggerCommandArguments>
+    <LocalDebuggerWorkingDirectory>$(WebBuildDir)\bin</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+</Project>
