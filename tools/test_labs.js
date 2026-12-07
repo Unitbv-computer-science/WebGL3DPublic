@@ -57,17 +57,23 @@ function serve(root) {
       if (msg.type() === 'error' && !text.includes('favicon')) errors.push(text);
     });
     tab.on('pageerror', (err) => errors.push(err.message));
-    await tab.goto(`http://127.0.0.1:${port}/${page}`);
-    await tab.waitForTimeout(2500);
     const shot = path.join(outDir, page.replace('.html', '.png'));
-    await tab.screenshot({ path: shot });
+    try {
+      await tab.goto(`http://127.0.0.1:${port}/${page}`);
+      await tab.waitForTimeout(2500);
+      // Pe CI (SwiftShader, fara placa video) un cadru al scenelor mari poate dura cateva secunde:
+      // captura asteapta mai mult, iar o pagina care tot nu raspunde e raportata, fara sa opreasca testul.
+      await tab.screenshot({ path: shot, timeout: 120000 });
+    } catch (err) {
+      errors.push(`captura: ${err.message.split('\n')[0]}`);
+    }
     if (errors.length) {
       failed++;
       console.log(`ESEC  ${page}\n      ${errors.join('\n      ')}`);
     } else {
       console.log(`OK    ${page}  ->  ${path.relative(process.cwd(), shot)}`);
     }
-    await tab.close();
+    await tab.close().catch(() => {});
   }
 
   await browser.close();

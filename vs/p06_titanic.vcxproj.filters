@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{8F9D6F93-0886-55D3-B8D3-DC46E22C23DA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{974CCC56-A0EE-5D34-A25D-DAF222ECC7E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{65318D11-97F4-5441-881D-A6B39423EDED}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p06_titanic\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p06_titanic\starter\shaders\ocean.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p06_titanic\starter\shaders\ocean.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p06_titanic\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="WebGL3D make_assets.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Serpentinele Tampei</name>
+    <trkseg>
+      <trkpt lat="45.640000" lon="25.589500"></trkpt>
+      <trkpt lat="45.640446" lon="25.590647"></trkpt>
+      <trkpt lat="45.638379" lon="25.590153"></trkpt>
+      <trkpt lat="45.639662" lon="25.591847"></trkpt>
+      <trkpt lat="45.637596" lon="25.591353"></trkpt>
+      <trkpt lat="45.638879" lon="25.593047"></trkpt>
+      <trkpt lat="45.636813" lon="25.592553"></trkpt>
+      <trkpt lat="45.638096" lon="25.594247"></trkpt>
+      <trkpt lat="45.636029" lon="25.593753"></trkpt>
+      <trkpt lat="45.637312" lon="25.595447"></trkpt>
+      <trkpt lat="45.635246" lon="25.594953"></trkpt>
+      <trkpt lat="45.636529" lon="25.596647"></trkpt>
+      <trkpt lat="45.635300" lon="25.596700"></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

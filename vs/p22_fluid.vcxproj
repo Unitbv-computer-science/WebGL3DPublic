@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generat de tools/generate_vs.py. Nu editati de mana. -->
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{FC24667E-D7FE-50F1-90C4-247C172B7FC8}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+    <ProjectName>p22_fluid</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <LabTarget>p22_fluid</LabTarget>
+  </PropertyGroup>
+  <Import Project="WebGL3D.props" />
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p22_fluid\starter\Fluid.cpp" />
+    <ClCompile Include="..\proiecte\p22_fluid\starter\Fluid.h" />
+    <ClCompile Include="..\proiecte\p22_fluid\starter\main.cpp" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\advect.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\curl.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\divergence.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\gradient.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\pressure.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\quad.vert" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\ripple.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\scale.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\splat.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\vorticity.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\water.frag" />
+    <None Include="..\proiecte\p22_fluid\starter\shaders\water.vert" />
+    <None Include="..\proiecte\p22_fluid\README.md" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

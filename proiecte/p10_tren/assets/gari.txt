@@ -1,0 +1,5 @@
+# nume x z (pozitia aproximativa a garii; se lipeste de cea mai apropiata sina)
+Sinaia -1117.2 8660.7
+Busteni -2171.9 1369.2
+Azuga -968.8 -2037.2
+Predeal 789.1 -8582.8

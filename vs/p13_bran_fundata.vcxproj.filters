@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{5C1FF752-03AF-590C-BBB7-91CA4D525F15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{740F1A7D-BBED-5B25-889E-905E55B5CCFD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{5E368598-F60D-59D5-A8DA-4A6872AE22C4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p13_bran_fundata\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p13_bran_fundata\starter\shaders\terrain.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p13_bran_fundata\starter\shaders\terrain.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p13_bran_fundata\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

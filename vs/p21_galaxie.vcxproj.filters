@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{FA9A7E94-93E7-59BA-866C-097C2B4AD56C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{E90FC946-CCDD-5F7D-BEDA-4E7BE8B5F5D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{3E315AEE-8E89-5E2B-824F-876F4FD4240F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p21_galaxie\starter\Galaxy.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\proiecte\p21_galaxie\starter\Galaxy.h">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\proiecte\p21_galaxie\starter\GalaxyWebGPU.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\proiecte\p21_galaxie\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p21_galaxie\starter\shaders\galaxie.wgsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p21_galaxie\starter\shaders\post.wgsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p21_galaxie\starter\shaders\scena.wgsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p21_galaxie\starter\shaders\stele.wgsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p21_galaxie\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

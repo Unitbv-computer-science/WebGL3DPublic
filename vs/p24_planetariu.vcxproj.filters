@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{63A291A3-3FAD-5B53-86DE-AD9DBEF36999}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{9467516A-6298-56D2-B5F6-D6277C7643F5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{C2CFE4FF-987B-5730-A838-697F5CDE44D1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p24_planetariu\starter\Ephemeris.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\proiecte\p24_planetariu\starter\Ephemeris.h">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\proiecte\p24_planetariu\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\atmo.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\glow.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\glow.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\ground.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\lines.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\lines.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\logdepth.glsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\planet.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\planet.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\quad.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\rings.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\stars.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\stars.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\starter\shaders\sun.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p24_planetariu\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

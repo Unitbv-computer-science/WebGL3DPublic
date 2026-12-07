@@ -1,0 +1,178 @@
+# id	nume	continent	populatie	PIB (milioane USD)	ISO	capitala	longitudine	latitudine (punctul etichetei)
+1	Fiji	Oceania	889953	5496	FJI	Suva	177.975	-17.826
+2	Tanzania	Africa	58005463	63177	TZA	Dar es Salaam	34.959	-6.052
+3	W. Sahara	Africa	603253	907	SAH	-	-12.630	23.968
+4	Canada	America de Nord	37589262	1736425	CAN	Ottawa	-101.911	60.324
+5	Statele Unite ale Americii	America de Nord	328239523	21433226	USA	Washington,  D.C.	-97.483	39.538
+6	Kazahstan	Asia	18513930	181665	KAZ	Nur-Sultan	68.686	49.054
+7	Uzbekistan	Asia	33580650	57921	UZB	Tashkent	64.005	41.694
+8	Papua Noua Guinee	Oceania	8776109	24829	PNG	Port Moresby	143.910	-5.695
+9	Indonezia	Asia	270625568	1119190	IDN	Jakarta	101.893	-0.954
+10	Argentina	America de Sud	44938712	445445	ARG	Buenos Aires	-64.173	-33.501
+11	Chile	America de Sud	18952038	282318	CHL	Santiago	-72.319	-38.152
+12	R. D. Congo	Africa	86790567	50400	COD	Kinshasa	23.459	-1.858
+13	Somalia	Africa	10192317	4719	SOM	Mogadishu	45.192	3.569
+14	Kenya	Africa	52573973	95503	KEN	Nairobi	37.908	0.549
+15	Sudan	Africa	42813238	30513	SDN	Khartoum	29.261	16.331
+16	Ciad	Africa	15946876	11314	TCD	N'Djamena	18.645	15.143
+17	Haiti	America de Nord	11263077	14332	HTI	Port-au-Prince	-72.224	19.264
+18	Dominican Rep.	America de Nord	10738958	88941	DOM	Santo Domingo	-70.654	19.104
+19	Rusia	Europa	144373535	1699876	RUS	Moscova	44.686	58.249
+20	Bahamas	America de Nord	389482	13578	BHS	Nassau	-77.147	26.402
+21	Falkland Is.	America de Sud	3398	282	FLK	-	-58.739	-51.609
+22	Norvegia	Europa	5347896	403336	NOR	Oslo	9.680	61.357
+23	Groenlanda	America de Nord	56225	3051	GRL	-	-39.335	74.319
+24	Fr. S. Antarctic Lands	Ocean	140	16	ATF	-	69.122	-49.304
+25	Timor-Leste	Asia	1293119	2017	TLS	Dili	125.855	-8.804
+26	Africa de Sud	Africa	58558270	351431	ZAF	Johannesburg	23.666	-29.709
+27	Lesotho	Africa	2125268	2376	LSO	Maseru	28.247	-29.480
+28	Mexic	America de Nord	127575529	1268870	MEX	Ciudad de Mexico	-102.289	23.920
+29	Uruguay	America de Sud	3461734	56045	URY	Montevideo	-55.967	-32.961
+30	Brazilia	America de Sud	211049527	1839758	BRA	Brasilia	-49.559	-12.099
+31	Bolivia	America de Sud	11513100	40895	BOL	La Paz	-64.593	-16.666
+32	Peru	America de Sud	32510453	226848	PER	Lima	-72.900	-12.977
+33	Columbia	America de Sud	50339443	323615	COL	Bogota	-73.174	3.373
+34	Panama	America de Nord	4246439	66800	PAN	Panama City	-80.352	8.722
+35	Costa Rica	America de Nord	5047561	61801	CRI	San Jose	-84.078	10.065
+36	Nicaragua	America de Nord	6545502	12520	NIC	Managua	-85.069	12.671
+37	Honduras	America de Nord	9746117	25095	HND	Tegucigalpa	-86.888	14.795
+38	El Salvador	America de Nord	6453553	27022	SLV	San Salvador	-88.890	13.685
+39	Guatemala	America de Nord	16604026	76710	GTM	Guatemala City	-90.497	14.982
+40	Belize	America de Nord	390353	1879	BLZ	Belmopan	-88.713	17.202
+41	Venezuela	America de Sud	28515829	482359	VEN	Caracas	-64.599	7.182
+42	Guyana	America de Sud	782766	5173	GUY	Georgetown	-58.943	5.124
+43	Suriname	America de Sud	581363	3697	SUR	Paramaribo	-55.911	4.144
+44	Franta	Europa	67059887	2715518	FRA	Paris	2.552	46.696
+45	Ecuador	America de Sud	17373662	107435	ECU	Quito	-78.188	-1.259
+46	Puerto Rico	America de Nord	3193694	104988	PRI	-	-66.481	18.235
+47	Jamaica	America de Nord	2948279	16458	JAM	Kingston	-77.319	18.137
+48	Cuba	America de Nord	11333483	100023	CUB	Havana	-77.976	21.334
+49	Zimbabwe	Africa	14645468	21440	ZWE	Harare	29.925	-18.912
+50	Botswana	Africa	2303697	18340	BWA	Gaborone	24.179	-22.103
+51	Namibia	Africa	2494530	12366	NAM	Windhoek	17.108	-20.575
+52	Senegal	Africa	16296364	23578	SEN	Dakar	-14.779	15.138
+53	Mali	Africa	19658031	17279	MLI	Bamako	-2.038	18.693
+54	Mauritania	Africa	4525696	7600	MRT	Nouakchott	-9.740	19.587
+55	Benin	Africa	11801151	14390	BEN	Cotonou	2.352	10.325
+56	Niger	Africa	23310715	12911	NER	Niamey	9.504	17.446
+57	Nigeria	Africa	200963599	448120	NGA	Abuja	7.503	9.440
+58	Camerun	Africa	25876380	39007	CMR	Yaounde	12.473	4.585
+59	Togo	Africa	8082366	5490	TGO	Lome	1.058	8.807
+60	Ghana	Africa	30417856	66983	GHA	Accra	-1.037	7.718
+61	Coasta de Fildes	Africa	25716544	58539	CIV	Abidjan	-5.569	7.491
+62	Guinea	Africa	12771246	12296	GIN	Conakry	-10.016	10.619
+63	Guinea-Bissau	Africa	1920922	1339	GNB	Bissau	-14.524	12.164
+64	Liberia	Africa	4937374	3070	LBR	Monrovia	-9.460	6.447
+65	Sierra Leone	Africa	7813215	4121	SLE	Freetown	-11.764	8.617
+66	Burkina Faso	Africa	20321378	15990	BFA	Ouagadougou	-1.364	12.673
+67	Republica Centrafricana	Africa	4745185	2220	CAF	Bangui	20.907	6.990
+68	Congo	Africa	5380508	12267	COG	Brazzaville	15.900	0.142
+69	Gabon	Africa	2172579	16874	GAB	Libreville	11.836	-0.438
+70	Eq. Guinea	Africa	1355986	11026	GNQ	Malabo	8.990	2.333
+71	Zambia	Africa	17861030	23309	ZMB	Lusaka	26.395	-14.661
+72	Malawi	Africa	18628747	7666	MWI	Lilongwe	33.608	-13.387
+73	Mozambic	Africa	30366036	15291	MOZ	Maputo	37.838	-13.943
+74	eSwatini	Africa	1148130	4471	SWZ	Mbabane	31.467	-26.534
+75	Angola	Africa	31825295	88815	AGO	Luanda	17.984	-12.183
+76	Burundi	Africa	11530580	3012	BDI	Bujumbura	29.917	-3.333
+77	Israel	Asia	9053300	394652	ISR	Jerusalem	34.848	30.911
+78	Liban	Asia	6855713	51991	LBN	Beirut	35.993	34.133
+79	Madagascar	Africa	26969307	14114	MDG	Antananarivo	46.704	-18.628
+80	Palestine	Asia	4685306	16276	PSX	-	35.291	32.047
+81	Gambia	Africa	2347706	1826	GMB	Banjul	-14.998	13.642
+82	Tunisia	Africa	11694719	38796	TUN	Tunis	9.008	33.687
+83	Algeria	Africa	43053054	171091	DZA	Alger	2.808	27.397
+84	Iordania	Asia	10101694	44502	JOR	Amman	36.376	30.805
+85	Emiratele Arabe Unite	Asia	9770529	421142	ARE	Abu Dhabi	54.547	23.466
+86	Qatar	Asia	2832067	175837	QAT	Doha	51.144	25.237
+87	Kuweit	Asia	4207083	134628	KWT	Kuwait City	47.314	29.414
+88	Irak	Asia	39309783	234094	IRQ	Bagdad	43.262	33.094
+89	Oman	Asia	4974986	76331	OMN	Muscat	57.337	22.120
+90	Vanuatu	Oceania	299882	934	VUT	Port Vila	166.909	-15.372
+91	Cambodia	Asia	16486542	27089	KHM	Phnom Penh	104.505	12.648
+92	Thailanda	Asia	69625582	543548	THA	Bangkok	101.073	15.460
+93	Laos	Asia	7169455	18173	LAO	Vientiane	102.534	19.432
+94	Myanmar	Asia	54045420	76085	MMR	Yangon	95.804	21.574
+95	Vietnam	Asia	96462106	261921	VNM	Hanoi	105.387	21.715
+96	Coreea de Nord	Asia	25666161	40000	PRK	Pyongyang	126.445	39.885
+97	Coreea de Sud	Asia	51709098	1646739	KOR	Seul	128.130	36.385
+98	Mongolia	Asia	3225167	13996	MNG	Ulaanbaatar	104.150	45.997
+99	India	Asia	1366417754	2868929	IND	New Delhi	79.358	22.687
+100	Bangladesh	Asia	163046161	302571	BGD	Dhaka	89.685	24.215
+101	Bhutan	Asia	763092	2530	BTN	Thimphu	90.040	27.537
+102	Nepal	Asia	28608710	30641	NPL	Kathmandu	83.640	28.298
+103	Pakistan	Asia	216565318	278221	PAK	Islamabad	68.546	29.328
+104	Afganistan	Asia	38041754	19291	AFG	Kabul	66.497	34.164
+105	Tadjikistan	Asia	9321018	8116	TJK	Dushanbe	72.587	38.200
+106	Kargazstan	Asia	6456900	8454	KGZ	Bishkek	74.533	41.669
+107	Turkmenistan	Asia	5942089	40761	TKM	Ashgabat	58.677	39.855
+108	Iran	Asia	82913906	453996	IRN	Teheran	54.931	32.166
+109	Siria	Asia	17070135	98830	SYR	Damasc	38.278	35.007
+110	Armenia	Asia	2957731	13672	ARM	Erevan	44.801	40.459
+111	Suedia	Europa	10285453	530883	SWE	Stockholm	19.017	65.859
+112	Belarus	Europa	9466856	63080	BLR	Minsk	28.418	53.822
+113	Ucraina	Europa	44385155	153781	UKR	Kiev	32.141	49.725
+114	Polonia	Europa	37970874	595858	POL	Varsovia	19.490	51.990
+115	Austria	Europa	8877067	445075	AUT	Viena	14.131	47.519
+116	Ungaria	Europa	9769949	163469	HUN	Budapesta	19.448	47.087
+117	Republica Moldova	Europa	2657637	11968	MDA	Chisinau	28.488	47.435
+118	Romania	Europa	19356544	250077	ROU	Bucuresti	24.973	45.733
+119	Lituania	Europa	2786844	54627	LTU	Vilnius	24.090	55.104
+120	Letonia	Europa	1912789	34102	LVA	Riga	25.459	57.067
+121	Estonia	Europa	1326590	31471	EST	Tallinn	25.867	58.725
+122	Germania	Europa	83132799	3861123	DEU	Berlin	9.678	50.962
+123	Bulgaria	Europa	6975761	68558	BGR	Sofia	25.157	42.509
+124	Grecia	Europa	10716322	209852	GRC	Atena	21.726	39.493
+125	Turcia	Asia	83429615	761425	TUR	Ankara	34.508	39.345
+126	Albania	Europa	2854191	15279	ALB	Tirana	20.114	40.655
+127	Croatia	Europa	4067500	60752	HRV	Zagreb	16.372	45.806
+128	Elvetia	Europa	8574832	703082	CHE	Berna	7.464	46.719
+129	Luxemburg	Europa	619896	71104	LUX	Luxembourg	6.078	49.734
+130	Belgia	Europa	11484055	533097	BEL	Bruxelles	4.800	50.785
+131	Tarile de Jos	Europa	17332850	907050	NLD	Amsterdam	5.611	52.422
+132	Portugalia	Europa	10269417	238785	PRT	Lisabona	-8.272	39.607
+133	Spania	Europa	47076781	1393490	ESP	Madrid	-3.465	40.091
+134	Irlanda	Europa	4941444	388698	IRL	Dublin	-7.799	53.079
+135	New Caledonia	Oceania	287800	10770	NCL	-	165.084	-21.065
+136	Solomon Is.	Oceania	669823	1589	SLB	Honiara	159.170	-8.030
+137	Noua Zeelanda	Oceania	4917000	206928	NZL	Wellington	172.787	-39.759
+138	Australia	Oceania	25364307	1396567	AUS	Canberra	134.050	-24.130
+139	Sri Lanka	Asia	21803000	84008	LKA	Colombo	80.705	7.581
+140	China	Asia	1397715000	14342903	CHN	Beijing	106.337	32.498
+141	Taiwan	Asia	23568378	1127000	TWN	Taipei	120.868	23.652
+142	Italia	Europa	60297396	2003576	ITA	Roma	11.077	44.732
+143	Danemarca	Europa	5818553	350104	DNK	Kobenhavn	9.018	55.967
+144	Regatul Unit	Europa	66834405	2829108	GBR	Londra	-2.116	54.403
+145	Islanda	Europa	361313	24188	ISL	Reykjavik	-18.674	64.779
+146	Azerbaidjan	Asia	10023318	48047	AZE	Baku	47.211	40.402
+147	Georgia	Asia	3720382	17477	GEO	Tbilisi	43.736	41.870
+148	Filipine	Asia	108116615	376795	PHL	Manila	122.465	11.198
+149	Malaezia	Asia	31949777	364681	MYS	Kuala Lumpur	113.837	2.529
+150	Brunei	Asia	433285	13469	BRN	Bandar Seri Begawan	114.552	4.448
+151	Slovenia	Europa	2087946	54174	SVN	Ljubljana	14.915	46.061
+152	Finlanda	Europa	5520314	269296	FIN	Helsinki	27.276	63.252
+153	Slovacia	Europa	5454073	105079	SVK	Bratislava	19.050	48.734
+154	Cehia	Europa	10669709	250680	CZE	Praga	15.378	49.882
+155	Eritrea	Africa	6081196	2065	ERI	Asmara	38.286	15.787
+156	Japonia	Asia	126264931	5081769	JPN	Tokyo	138.442	36.143
+157	Paraguay	America de Sud	7044636	38145	PRY	Asuncion	-60.146	-21.675
+158	Yemen	Asia	29161922	22581	YEM	Sanaa	45.874	15.328
+159	Arabia Saudita	Asia	34268528	792966	SAU	Riad	44.700	23.807
+160	Antarctica	Antarctica	4490	898	ATA	-	35.885	-79.843
+161	N. Cyprus	Asia	326000	3600	CYN	-	33.692	35.216
+162	Cipru	Asia	1198575	24948	CYP	Nicosia	33.084	34.913
+163	Maroc	Africa	36471769	119700	MAR	Rabat	-7.187	31.651
+164	Egipt	Africa	100388073	303092	EGY	Cairo	29.446	26.186
+165	Libia	Africa	6777452	52091	LBY	Tripoli	18.011	26.639
+166	Etiopia	Africa	112078730	95912	ETH	Addis Abeba	39.089	8.033
+167	Djibouti	Africa	973560	3324	DJI	Djibouti	42.499	11.976
+168	Somaliland	Africa	5096159	17836	SOL	Hargeisa	46.732	9.444
+169	Uganda	Africa	44269594	35165	UGA	Kampala	32.949	1.973
+170	Rwanda	Africa	12626950	10354	RWA	Kigali	30.104	-1.897
+171	Bosnia si Hertegovina	Europa	3301000	20164	BIH	Sarajevo	18.068	44.091
+172	Macedonia de Nord	Europa	2083459	12547	MKD	Skopje	21.556	41.558
+173	Serbia	Europa	6944975	51475	SRB	Belgrad	20.788	44.190
+174	Muntenegru	Europa	622137	5542	MNE	Podgorica	19.144	42.803
+175	Kosovo	Europa	1794248	7926	KOS	Pristina	20.861	42.594
+176	Trinidad and Tobago	America de Nord	1394973	24269	TTO	Port-of-Spain	-60.918	10.999
+177	S. Sudan	Africa	11062113	11998	SDS	-	30.390	7.230

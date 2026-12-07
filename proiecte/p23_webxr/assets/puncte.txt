@@ -1,0 +1,6 @@
+# x y z titlu - generat de make_assets.py (textele sunt in panou_N.png)
+0.00 3.40 17.20 Orga Buchholz
+-9.00 3.20 4.00 Covoarele anatoliene
+0.00 2.30 12.00 Cristelnita de bronz
+0.00 2.20 -36.00 Corul
+8.50 2.60 -4.00 Numele bisericii

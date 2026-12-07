@@ -7,6 +7,11 @@
 #include <GLFW/emscripten_glfw3.h>
 #include <emscripten/emscripten.h>
 
+#if WEBGL3D_WITH_IMGUI
+#include <imgui.h>
+#include <imgui_impl_glfw.h>
+#endif
+
 #include <algorithm>
 #include <stdexcept>
 
@@ -54,6 +59,12 @@ WebGPUApplication::WebGPUApplication(WebGPUAppConfig cfg)
 
 WebGPUApplication::~WebGPUApplication()
 {
+#if WEBGL3D_WITH_IMGUI
+    if (guiEnabled) {
+        ImGui_ImplGlfw_Shutdown();
+        ImGui::DestroyContext();
+    }
+#endif
     if (window) {
         glfwDestroyWindow(window);
     }
@@ -160,6 +171,17 @@ void WebGPUApplication::Start()
     surfaceFormat = caps.formatCount > 0 ? caps.formats[0] : wgpu::TextureFormat::BGRA8Unorm;
     ConfigureSurface();
 
+#if WEBGL3D_WITH_IMGUI
+    if (config.gui) {
+        IMGUI_CHECKVERSION();
+        ImGui::CreateContext();
+        ImGui::GetIO().IniFilename = nullptr;
+        ImGui::StyleColorsDark();
+        ImGui_ImplGlfw_InitForOther(window, true); // inlantuie callback-urile de input ale engine-ului
+        guiEnabled = true;
+    }
+#endif
+
     try {
         OnInit();
     } catch (const std::exception& e) {
@@ -167,6 +189,10 @@ void WebGPUApplication::Start()
         return;
     }
     OnResize(width, height);
+#if WEBGL3D_WITH_IMGUI
+    // Dupa OnInit: aplicatia poate adauga fonturi; textura fontului se construieste aici.
+    if (guiEnabled) guiRenderer.Init(device, surfaceFormat);
+#endif
 
     lastTime = glfwGetTime();
     running = true;
@@ -201,7 +227,21 @@ void WebGPUApplication::Frame()
         Quit();
     }
 
+#if WEBGL3D_WITH_IMGUI
+    if (guiEnabled) {
+        ImGui_ImplGlfw_NewFrame();
+        ImGui::NewFrame();
+        input.guiWantsMouse = ImGui::GetIO().WantCaptureMouse;
+        input.guiWantsKeyboard = ImGui::GetIO().WantCaptureKeyboard;
+    }
+#endif
     OnUpdate(deltaTime);
+#if WEBGL3D_WITH_IMGUI
+    if (guiEnabled) {
+        OnGui();
+        ImGui::Render();
+    }
+#endif
 
     // Imaginea canvas-ului pentru acest cadru.
     wgpu::SurfaceTexture surfaceTexture;
@@ -217,6 +257,9 @@ void WebGPUApplication::Frame()
     encoderDesc.label = "cadru";
     wgpu::CommandEncoder encoder = device.CreateCommandEncoder(&encoderDesc);
     OnRender(encoder, target);
+#if WEBGL3D_WITH_IMGUI
+    if (guiEnabled) guiRenderer.Render(ImGui::GetDrawData(), encoder, target);
+#endif
     wgpu::CommandBuffer commands = encoder.Finish();
     queue.Submit(1, &commands);
     // In browser nu apelam surface.Present(): canvas-ul se afiseaza singur la sfarsitul cadrului.

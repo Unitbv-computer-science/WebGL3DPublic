@@ -1,6 +1,7 @@
 #pragma once
 
 #include "webgl3d/core/Input.h"
+#include "webgl3d/webgpu/ImGuiRenderer.h"
 
 #include <glm/vec3.hpp>
 #include <webgpu/webgpu_cpp.h>
@@ -14,6 +15,8 @@ namespace webgl3d {
 struct WebGPUAppConfig {
     std::string title = "WebGL3D - WebGPU";
     glm::vec3 clearColor{0.1f, 0.1f, 0.12f};
+    // true: interfata Dear ImGui (OnGui), desenata cu WebGPU peste imaginea cadrului (proiectele WebGPU).
+    bool gui = false;
 };
 
 // Clasa de baza pentru laboratoarele WebGPU (L13, L14). Aceeasi idee ca Application:
@@ -47,6 +50,8 @@ public:
     long long FrameCount() const { return frameCount; }
 
     const wgpu::Device& Device() const { return device; }
+    // Adapter-ul ales (GetInfo: producatorul, tipul: placa video sau CPU, ca SwiftShader).
+    const wgpu::Adapter& Adapter() const { return adapter; }
     const wgpu::Queue& Queue() const { return queue; }
     // Formatul texturii canvas-ului (de obicei BGRA8Unorm): pipeline-urile care deseneaza pe ecran il folosesc.
     wgpu::TextureFormat SurfaceFormat() const { return surfaceFormat; }
@@ -65,6 +70,8 @@ protected:
     virtual void OnInit() {}
     virtual void OnUpdate(float /*deltaTime*/) {}
     virtual void OnRender(wgpu::CommandEncoder& /*encoder*/, const wgpu::TextureView& /*target*/) {}
+    // Ferestrele ImGui ale cadrului (doar cu WebGPUAppConfig::gui = true); apelat dupa OnUpdate.
+    virtual void OnGui() {}
     // Dupa redimensionarea canvas-ului (texturile de aceeasi dimensiune, ex. depth, se recreeaza aici).
     virtual void OnResize(int /*width*/, int /*height*/) {}
     virtual void OnShutdown() {}
@@ -97,6 +104,8 @@ private:
     bool quitRequested = false;
     double lastTime = 0.0;
     long long frameCount = 0;
+    bool guiEnabled = false;
+    webgpu::ImGuiRenderer guiRenderer;
 };
 
 } // namespace webgl3d

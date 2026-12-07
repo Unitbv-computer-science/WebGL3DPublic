@@ -1,0 +1,12 @@
+deinotherium|Deinotherium|Miocen, acum ~10 milioane de ani|Rudă îndepărtată a elefanților, cu colții curbați în jos. Un schelet aproape complet a fost găsit în 1890 la Mânzați (Vaslui).
+carnivor|Dinozaur carnivor|Cretacic târziu, ~68 milioane de ani|Prădător biped de ~12 m, cu craniu masiv și membre anterioare foarte scurte.
+stegozaur|Stegozaur|Jurasic târziu, ~150 milioane de ani|Ierbivor cu plăci osoase pe spate și țepi pe coadă, folosiți pentru apărare.
+pterozaur|Pterozaur|Cretacic, ~70 milioane de ani|Reptilă zburătoare, nu dinozaur. Aripa era o membrană întinsă pe al patrulea deget.
+amonit|Amonit|Jurasic, ~180 milioane de ani|Moluscă marină cu cochilie spiralată, înrudită cu sepiile. Fosilă foarte comună.
+pelican|Pelican comun|Delta Dunării|Cea mai mare colonie de pelicani din Europa e în Delta Dunării. Sacul de sub cioc ține peștii.
+flamingo|Flamingo|Africa, sudul Europei|Culoarea roz vine din pigmenții algelor și crustaceilor pe care îi mănâncă.
+vultur|Acvilă de munte|Carpați|Răpitoare cu anvergura de peste 2 m; cuibărește pe stânci greu accesibile.
+bufnita|Bufniță|Păduri din toată țara|Vânează noaptea; zborul ei e aproape fără zgomot datorită penelor cu margini moi.
+barza|Barză albă|Câmpie, sate|Migrează iarna în Africa, peste Bosfor; revine primăvara în același cuib.
+pescarus|Pescăraș albastru|Râuri și lacuri|Se aruncă în apă după pești mici; are penaj albastru-turcoaz strălucitor.
+crocodil|Diorama savanei africane|Crocodil de Nil, flamingi, salcâmi|Fundalul e pictat pe trei straturi aflate la adâncimi diferite: când te miști, ele se deplasează diferit (paralaxă).
