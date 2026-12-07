@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{7A24890A-14B1-5F18-A664-FA269C024A66}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{E9C2E866-A8EC-5490-9E8A-E594E6AF808C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{2A774FB0-FF6B-58B1-9774-CCC5087B56AE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p26_planete\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p26_planete\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

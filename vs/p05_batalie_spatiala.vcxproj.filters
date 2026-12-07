@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{1FC71D6F-0059-5DEA-A1FC-B51CA7C215ED}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{0675CD78-41DC-5CC3-8870-27B43963BEC9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{B6BF01AD-07C1-504A-8667-CBCAEDE909E5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p05_batalie_spatiala\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\noise3.glsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\planet.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\planet.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\space.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\space.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p05_batalie_spatiala\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

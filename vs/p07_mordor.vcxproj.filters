@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{2346FED1-81B3-5065-A5F3-AAECA293137D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{515E0B4B-DF55-579D-8403-98DF84ACD087}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{6638F17D-BAC3-5B8C-9F52-CDD62F32E340}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p07_mordor\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p07_mordor\starter\shaders\relief.glsl">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p07_mordor\starter\shaders\terrain.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p07_mordor\starter\shaders\terrain.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p07_mordor\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

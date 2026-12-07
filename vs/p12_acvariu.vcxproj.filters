@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{05B22CB8-79FF-55B9-8D69-2B02F44A6204}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{868604E7-765F-581D-B957-F5FE62CA3BA5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{BBF1071D-7629-5187-B595-2C84F4C8B41D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p12_acvariu\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p12_acvariu\starter\shaders\fish.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p12_acvariu\starter\shaders\plant.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p12_acvariu\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

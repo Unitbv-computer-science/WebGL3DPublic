@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Sursa">
+      <UniqueIdentifier>{AFD2AEAD-C468-54B1-8DDD-E9D1A6F7D8D7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shadere">
+      <UniqueIdentifier>{4D241C83-B635-5E76-9D5A-1529445DC0E5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentatie">
+      <UniqueIdentifier>{6AB8ECDE-67B0-5E2B-BA32-F3E226CB23C1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p22_fluid\starter\Fluid.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\proiecte\p22_fluid\starter\Fluid.h">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\proiecte\p22_fluid\starter\main.cpp">
+      <Filter>Sursa</Filter>
+    </ClCompile>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\advect.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\curl.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\divergence.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\gradient.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\pressure.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\quad.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\ripple.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\scale.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\splat.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\vorticity.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\water.frag">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\starter\shaders\water.vert">
+      <Filter>Shadere</Filter>
+    </None>
+    <None Include="..\proiecte\p22_fluid\README.md">
+      <Filter>Documentatie</Filter>
+    </None>
+  </ItemGroup>
+</Project>

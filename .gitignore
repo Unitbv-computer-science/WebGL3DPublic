@@ -8,3 +8,4 @@ CMakeUserPresets.json
 *.user
 *.suo
 imgui.ini
+__pycache__/

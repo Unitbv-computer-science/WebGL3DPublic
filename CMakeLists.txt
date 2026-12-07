@@ -23,6 +23,7 @@ set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 
 option(WEBGL3D_WITH_IMGUI "Panouri de parametri cu Dear ImGui" ON)
 option(WEBGL3D_BUILD_LABS "Compileaza laboratoarele" ON)
+option(WEBGL3D_BUILD_PROJECTS "Compileaza proiectele de semestru (proiecte/)" ON)
 option(WEBGL3D_BUILD_SOLUTIONS "Compileaza si solutiile laboratoarelor (doar in repository-ul privat)" ON)
 
 set(WEBGL3D_RESOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/resources" CACHE PATH "Folderul cu resurse comune")
@@ -32,9 +33,14 @@ set(WEBGL3D_WEBGPU_SHELL_FILE "${CMAKE_CURRENT_SOURCE_DIR}/web/shell_webgpu.html
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 include(Dependencies)
 include(WebGLLab)
+include(WebGLProject)
 
 add_subdirectory(engine)
 
 if(WEBGL3D_BUILD_LABS)
     add_subdirectory(labs)
+endif()
+
+if(WEBGL3D_BUILD_PROJECTS AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/proiecte/CMakeLists.txt")
+    add_subdirectory(proiecte)
 endif()

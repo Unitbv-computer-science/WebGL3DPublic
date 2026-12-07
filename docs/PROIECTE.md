@@ -1,9 +1,13 @@
 # Teme de proiect
 
 Proiectul de semestru este o scenă 3D interactivă care rulează în browser, scrisă în C++ și compilată cu
-Emscripten în WebAssembly. Lista conține 24 de teme; în fiecare an se extrag aleator 8 dintre ele, iar la
-fiecare temă extrasă lucrează studenți din 3 grupe diferite. Temele extrase și scheletul lor de pornire
-se publică în acest repository la începutul proiectului.
+Emscripten în WebAssembly. Lista conține 32 de teme; în fiecare an se extrag aleator 8 dintre ele, iar la
+fiecare temă extrasă lucrează studenți din 3 grupe diferite. Scheletele de pornire ale tuturor temelor sunt
+publicate în acest repository, în `proiecte/pNN_nume/` (îndrumarul `README.md`, codul de pornire `starter/` și
+asset-urile), împreună cu biblioteca comună `proiecte/common`.
+
+Lista tuturor temelor, cu cerințele fiecăreia, este și separat, în [proiecte/TEME.md](../proiecte/TEME.md)
+(și ca document Word, `proiecte/Teme de proiect.docx`).
 
 ## Organizare
 
@@ -19,29 +23,73 @@ se publică în acest repository la începutul proiectului.
 - **Predare:** repository Git + pagină publicată (GitHub Pages sau itch.io), un README cu comenzile și
   tastele, un video de 1–2 minute.
 - **Prezentare:** demo live în browser, din link; fiecare membru explică o parte din cod.
-- **Asset-uri:** doar cu licență liberă (CC0, CC-BY), cu sursa trecută în README; dimensiunea totală a
+- **Asset-uri (modele, texturi, sunete):** doar proprii (făcute în Blender sau generate din cod, ca în
+  `tools/model_kit.py` și `tools/sound_kit.py`) sau cu licență liberă (CC0, CC-BY), cu sursa trecută în README; dimensiunea totală a
   paginii ≤ 100 MB. Temele inspirate din filme (5, 6, 7, 15) folosesc modele proprii sau CC0, fără
   asset-uri extrase din jocuri sau filme.
-- **Performanță:** ≥ 30 FPS pe un laptop cu GPU integrat, cu contorul de FPS afișat pe ecran.
+- **Performanță:** ≥ 60 FPS pe un laptop cu GPU integrat (cifra exactă, unde contează, e trecută la temă),
+  cu contorul de FPS afișat pe ecran.
+- **Fără motoare de jocuri:** nu se acceptă Unity, Unreal, Godot sau three.js/Babylon.js; scena se
+  construiește peste `engine/` al cursului.
 
 ## Cerințe comune și punctaj
 
-Cerințe minime comune (toate temele):
+Cerințe minime comune (toate temele), pe lângă cerințele minime ale temei:
 
-1. Build cu CMake + Emscripten; pagina rulează în Chrome și Firefox fără erori în consolă.
-2. Cameră liberă (WASD + mouse, pointer lock) și cel puțin un mod de cameră legat de obiectul principal
-   (cockpit sau third-person).
-3. Iluminare Phong cu o lumină direcțională și cel puțin o lumină punctuală sau spot, transmise prin UBO.
-4. Cel puțin un model OBJ texturat și un skybox (cubemap).
-5. Redimensionarea canvas-ului la fereastră și un HUD minimal (FPS, comenzi).
+1. **Build și rulare:** CMake + Emscripten; pagina rulează în Chrome și Firefox fără erori în consolă;
+   canvas-ul se redimensionează cu fereastra.
+2. **Cameră 3D:** cameră liberă (WASD + mouse) și cel puțin un mod de cameră legat de obiectul principal
+   (din cabină sau din spate), care nu intră în teren sau în obiecte.
+3. **Mesh-uri cu texturi:** modele încărcate din fișiere (OBJ), cu coordonate de textură și texturi.
+4. **Lumină:** iluminare Phong cu cel puțin o sursă de lumină (soarele sau o lampă) și, unde are sens,
+   lumini punctuale sau spot; parametrii luminilor transmiși prin UBO.
+5. **Umbre în shadere:** umbrele obiectelor 3D calculate cu shadow mapping (harta de adâncime văzută din
+   lumină, randată în framebuffer, apoi comparația în fragment shader, cu bias și PCF). În interior,
+   umbrele vin de la lampa principală.
+6. **Cerul:** scenele în aer liber au cer cu nori și soare (skybox sau cupolă procedurală); soarele dă
+   direcția luminii și a umbrelor.
+7. **Sunet:** ambianța scenei și efecte pentru acțiuni (motor, pași, coliziuni, interfață), cu Web Audio
+   (`proiect::Audio`); unde contează poziția, sunet 3D legat de obiecte. Volum și „fără sunet” în interfață.
+8. **Interfață:** HUD cu FPS și comenzi; la temele de simulare, panou de control (start, pauză, reset,
+   viteza simulării) și panou de statistici în timp real.
+
+### Nivelurile
 
 | Nivel | Ce se cere | Nota |
 | --- | --- | --- |
 | Minim | Cerințele comune + minimul temei | 5 |
 | Bun | + 2 extinderi din lista temei | 7 |
-| Foarte bun | + 4 extinderi, dintre care una din „tehnici avansate” (umbre, post-procesare, transform feedback, picking) | 9 |
+| Foarte bun | + 4 extinderi, dintre care una „avansată” (post-procesare, transform feedback, picking, simulare pe GPU) | 9 |
 | Excelent | + portarea scenei (sau a unei părți din ea) în WebGPU | 10 |
 | Bonus | Mod comparativ WebGL2 vs WebGPU cu măsurători de FPS, sau date reale încărcate dintr-un API public | +1 |
+
+### Criteriile de evaluare
+
+Nota finală a proiectului se calculează pe criteriile de mai jos; nivelul atins (tabelul de mai sus) dă
+punctajul primului criteriu.
+
+| Criteriu | Pondere | Ce urmărim |
+| --- | --- | --- |
+| Număr de funcționalități 3D utilizate | 30% | cerințele comune, minimul temei, extinderile, WebGPU |
+| Calitate / acuratețe | 20% | rulează fără erori, la FPS-ul cerut; simularea e corectă; codul e curat |
+| Focalizare pe rezultate | 15% | cerințele temei îndeplinite complet, la termenele etapelor |
+| Inovație | 15% | idei, efecte sau date proprii, peste cele cerute |
+| Comunicare | 10% | README, video, prezentarea și răspunsurile la întrebări |
+| Lucru în echipă | 10% | contribuția fiecărui membru (commit-uri, partea explicată la prezentare) |
+
+### Indicații pentru umbre și sunet
+
+- **Umbrele (shadow mapping):** un framebuffer doar cu adâncime (2048 × 2048), o cameră ortografică pusă
+  în direcția soarelui care acoperă zona din jurul camerei sau al obiectului principal (nu toată lumea:
+  rezoluția s-ar împărți pe kilometri), apoi toate obiectele care aruncă umbră desenate cu un shader minim.
+  În shaderele scenei: poziția în spațiul luminii (`uShadowMatrix` din `frame.glsl`), comparația cu harta
+  (`ShadowFactor`, cu bias și PCF 3 × 3) și doar lumina soarelui înmulțită cu factorul. Obiectele deformate
+  în vertex shader (relief din zgomot, pești, plante) se desenează în hartă cu același vertex shader.
+  Dezlegați harta de pe unitatea ei de textură înainte să scrieți din nou în ea.
+- **Sunetul:** `proiect::Audio` din biblioteca comună (`Init`, `Load`, `Play`, `Play3D`, apoi în fiecare
+  cadru `SetListener(camera)`, `SetVolume`, `SetPitch`, `SetPosition`). Buclele (motor, vânt, ploaie) pornesc
+  o singură dată și se modifică în timp; efectele scurte se pornesc la eveniment. Browserul pornește sunetul
+  doar după primul click sau prima tastă. Sunete proprii: `python tools/sound_kit.py` (exemple de sinteză).
 
 ## Temele reluate din SMMG3D
 
@@ -250,6 +298,95 @@ Aceste teme folosesc ce oferă browserul: rețea, VR, compute pe GPU.
   curentă; inelele lui Saturn cu transparență; logarithmic depth pentru distanțe mari.
 - **Tehnici:** instancing, transparență, precizia adâncimii, ierarhii (lab07, lab08).
 
+## Teme de simulare și sisteme
+
+Temele 25–32 pun accentul pe corectitudinea simulării și pe un modul reutilizabil (meteo, dialog, hartă).
+Cerințele lor complete sunt în [Teme de proiect](../proiecte/TEME.md); aici, pe scurt.
+
+### 25. Simulator de trafic
+
+- **Minim:** rețea de cel puțin 8 drumuri drepte sau curbe și 4 intersecții (cu și fără semafor), cu rute
+  multiple între două puncte; vehicule autonome care își aleg destinația și o calculează cu A*, Dijkstra
+  sau BFS pe graful drumurilor; păstrarea benzii, roșu/verde, prioritatea de dreapta, frânare și distanță
+  regulamentară; start, pauză, reset, viteza simulării; statistici (vehicule, timp mediu pe cursă, așteptare
+  în intersecții, curse terminate, viteză medie); 20 de vehicule la 60 FPS.
+- **Extinderi:** ore de vârf și ambuteiaje; noaptea cu faruri (spot-uri în UBO); camera din mașină; pietoni
+  la treceri; harta de căldură a aglomerației randată în textură.
+- **Tehnici:** grafuri, instancing, UBO, FBO (lab07, lab10, lab12).
+
+### 26. Generator de planete
+
+- **Minim:** planetă generată determinist dintr-un seed (sferă-cub deformată cu zgomot: munți, văi, câmpii),
+  biomurile pădure, câmpie, ocean, deșert, junglă, tundră; rotirea planetei, aterizarea și mersul pe ea;
+  panou cu butonul de generare, seed-ul și informații despre planetă; generarea în cel mult 10 s, 60 FPS.
+- **Extinderi:** nivel de detaliu pe distanță (quadtree pe fețele cubului), vegetație instanțiată cu pooling,
+  atmosferă și apă animată, sistem solar cu mai multe planete.
+- **Tehnici:** geometrie procedurală, LOD, instancing (lab07, lab08, lab09).
+
+### 27. Misiuni de drone
+
+- **Minim:** cel puțin 15 drone deasupra unui teren cu dealuri, clădiri și copaci; traseul misiunii desenat
+  cu mouse-ul pe teren (vizibil, cu toggle); formații linie, V, cerc, grid, cu tranziție treptată și refacute
+  când o dronă cade; evitarea obstacolelor și a dealurilor (altitudine minimă), păsări și vânt; panou cu
+  butoanele misiunii, formațiile și starea fiecărei drone (activă, viteză, imaginea camerei ei).
+- **Extinderi:** imaginea fiecărei drone randată în textură (render-to-texture), stoluri de păsări (boids),
+  vânt variabil vizibil în iarbă și copaci, reluarea misiunii.
+- **Tehnici:** FBO, instancing, boids, picking pe teren (lab07, lab11, lab12).
+
+### 28. Depozit inteligent
+
+- **Minim:** hală cu cel puțin 50 de rafturi, 2 stații de primire și 2 de expediere, pe un grid navigabil;
+  inventar (id, nume, cantitate, locație) cu adăugare, ștergere și comenzi; cel puțin 5 roboți autonomi care
+  primesc sarcini, navighează cu A*/Dijkstra/BFS, ridică și depun produsele și evită coliziunile (rezervări,
+  așteptare, replanificare); start, pauză, reset, viteza simulării; statistici (roboți activi, comenzi
+  terminate și în așteptare, timp mediu de livrare, distanța fiecărui robot); 10 roboți, 200 de produse.
+- **Extinderi:** strategii de alocare comparate în statistici, harta traseelor randată în textură, camera
+  dintr-un robot, încărcarea bateriilor.
+- **Tehnici:** grafuri, instancing, UBO cu multe lumini, FBO (lab07, lab10, lab12).
+
+### 29. Recrearea luptelor istorice (Rovine 1395, Hastings 1066, Waterloo 1815)
+
+- **Minim:** editor pentru teren, poziția armatelor și obiective; infanterie, cavalerie și arcași; parametri
+  înainte de luptă (mărime, formație, moral, vreme, plasare, avantajul terenului); unități autonome
+  (apropiere, atac la distanță potrivită, oprire când sunt blocate) cu atac, rază, apărare, precizie și
+  modificatori de teren; start, pauză, reset, viteză; statistici (soldați rămași pe tipuri, răniți, timp,
+  teren controlat); cel puțin 100 de unități.
+- **Extinderi:** săgeți cu traiectorie balistică pe GPU, praf și fum cu particule, harta teritoriului
+  controlat randată în textură, reluarea bătăliei.
+- **Tehnici:** instancing, transform feedback, FBO (lab07, lab11, lab12).
+
+### 30. Modul de dialog
+
+- **Minim:** un sat 3D cu personaje la care jucătorul merge și vorbește; dialogul stocat separat de cod,
+  într-un fișier binar (nod: text, următorul nod, emițătorul, alegerile); cutia de dialog cu numele, portretul
+  (opțional), textul, alegerile și butonul de continuare; ramuri după alegeri, condiții (obiecte, sarcini,
+  alegeri anterioare), evenimente (sarcini, obiecte, magazin, experiență), persistența stării; editor
+  vizual al grafului de noduri.
+- **Extinderi:** personajele se întorc spre jucător și gesticulează; camera se apropie în timpul
+  dialogului; voce sintetizată (Web Speech); iconițe deasupra personajelor cu sarcini.
+- **Tehnici:** interfață ImGui, serializare binară, camere (lab08, lab09).
+
+### 31. Sistem meteo
+
+- **Minim:** cer senin, înnorat, ploaie, ploaie torențială, furtună, ninsoare, ceață, vânt, cu tranziții
+  treptate; stropi, fulgi, ceață, nori, fulgere generate dinamic, suprafețe ude; lumina după vreme; sunetele
+  vremii; vântul mișcă iarba, copacii, particulele sau norii; panou cu pauză, reset, intensitate și
+  tranziție; prognoză automată pe o zi; 60 FPS la orice intensitate.
+- **Extinderi:** bălți care cresc și reflectă cerul, zăpada care se depune pe obiecte, curcubeu, ceață
+  volumetrică în post-procesare.
+- **Tehnici:** particule cu transform feedback, post-procesare, vertex shader animat (lab11, lab12).
+
+### 32. Hartă dinamică
+
+- **Minim:** o lume 3D explorabilă cu personaje, locații și obiective; harta 2D a scenei randată de sus și
+  actualizată cu deplasarea; simbolul jucătorului cu orientarea lui; ținta urmărită configurabilă;
+  orientare spre nord sau după jucător; zoom cu slider și rotița, cu limite; iconițe configurabile și
+  dinamice, afișate doar până la o rază, care dispar treptat la margine; direcția și distanța spre
+  obiectivul ales; fog of war care se descoperă treptat; toggle-uri pentru hartă, minimap/ecran complet și
+  orientare, cu scurtături configurabile.
+- **Extinderi:** relief umbrit pe hartă, trasee desenate pe hartă, busolă 3D, marcaje vizibile și în scenă.
+- **Tehnici:** render-to-texture, proiecție ortografică, picking (lab08, lab12).
+
 ## Dificultate și date externe
 
 Dificultatea este estimată pentru o echipă de 2 studenți.
@@ -280,6 +417,14 @@ Dificultatea este estimată pentru o echipă de 2 studenți.
 | 22. Fluid pe GPU | ridicată | FBO ping-pong | – |
 | 23. Tur WebXR | ridicată | randare stereo | – |
 | 24. Planetariu | medie | instancing + adâncime logaritmică | NASA, Hipparcos |
+| 25. Simulator de trafic | medie | grafuri + reguli de trafic | – |
+| 26. Generator de planete | ridicată | geometrie procedurală + LOD | – |
+| 27. Misiuni de drone | ridicată | formații + render-to-texture | – |
+| 28. Depozit inteligent | medie | planificare + rezervări | – |
+| 29. Lupte istorice | ridicată | multe unități autonome | – |
+| 30. Modul de dialog | medie | graf de dialog + editor | – |
+| 31. Sistem meteo | medie | particule + tranziții | – |
+| 32. Hartă dinamică | medie | render-to-texture + fog of war | – |
 
 ## Surse de date și asset-uri
 
@@ -294,3 +439,5 @@ Toate sursele de mai jos au licență liberă; treceți sursa fiecărui fișier 
 - Modele și texturi: [Poly Haven](https://polyhaven.com) și [Kenney](https://kenney.nl) (CC0),
   [Sketchfab](https://sketchfab.com) doar cu filtrul CC-BY sau CC0.
 - Planete: texturi NASA (domeniu public).
+- Sunete: generate din cod (`tools/sound_kit.py`) sau CC0, de pe [Freesound](https://freesound.org) (filtrul
+  Creative Commons 0) sau [Kenney](https://kenney.nl/assets?q=audio).

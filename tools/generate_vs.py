@@ -4,6 +4,8 @@
 Fiecare laborator devine un proiect de tip Makefile: Build apeleaza tools/vs_build.ps1
 (CMake + Ninja + emcc), iar F5 / Ctrl+F5 deschide pagina in browser cu emrun.
 Rezolvarile (labs/*/solution) devin proiecte separate, in folderul "Rezolvari", doar daca exista.
+Proiectele de semestru (proiecte/pNN_*) apar in folderul "Proiecte", rezolvarile lor in
+"Proiecte - rezolvari".
 
 Rulati scriptul dupa ce adaugati un laborator:  python tools/generate_vs.py
 """
@@ -29,6 +31,13 @@ def guid(name: str) -> str:
 
 def lab_folders() -> list[Path]:
     return sorted(p for p in (ROOT / "labs").iterdir() if (p / "starter").is_dir())
+
+
+def project_folders() -> list[Path]:
+    root = ROOT / "proiecte"
+    if not (root / "CMakeLists.txt").exists():
+        return []
+    return sorted(p for p in root.iterdir() if p.name != "common" and (p / "starter").is_dir())
 
 
 def project_xml(name: str, target: str, lab: Path, variant: str) -> tuple[str, str]:
@@ -115,6 +124,15 @@ def main() -> None:
             (VS_DIR / f"{name}.vcxproj").write_text(project, encoding="utf-8", newline="\r\n")
             (VS_DIR / f"{name}.vcxproj.filters").write_text(filters, encoding="utf-8", newline="\r\n")
             projects.append((name, folder))
+    for proj in project_folders():
+        variants = [("starter", proj.name, "Proiecte")]
+        if (proj / "solution").is_dir():
+            variants.append(("solution", f"{proj.name}_solution", "Proiecte - rezolvari"))
+        for variant, name, folder in variants:
+            project, filters = project_xml(name, name, proj, variant)
+            (VS_DIR / f"{name}.vcxproj").write_text(project, encoding="utf-8", newline="\r\n")
+            (VS_DIR / f"{name}.vcxproj.filters").write_text(filters, encoding="utf-8", newline="\r\n")
+            projects.append((name, folder))
 
     # Proiectele vechi (laboratoare sterse sau rezolvari lipsa in repo-ul public) dispar.
     names = {n for n, _ in projects}
@@ -122,7 +140,7 @@ def main() -> None:
         if path.name.split(".vcxproj")[0] not in names:
             path.unlink()
 
-    folders = sorted({f for _, f in projects}, key=["Laboratoare", "Rezolvari"].index)
+    folders = sorted({f for _, f in projects}, key=["Laboratoare", "Rezolvari", "Proiecte", "Proiecte - rezolvari"].index)
     lines = [
         "",
         "Microsoft Visual Studio Solution File, Format Version 12.00",

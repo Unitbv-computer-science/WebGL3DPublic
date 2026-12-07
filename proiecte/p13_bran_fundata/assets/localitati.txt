@@ -1,0 +1,8 @@
+# nume|x|z  (panoul de intrare se pune pe drum, langa acest punct)
+Rucăr|-8065.4|7402.8
+Podu Dâmboviței|-4840.8|6311.8
+Fundata|-39.0|2449.0
+Fundățica|1054.0|278.3
+Moieciu de Jos|4216.2|-4007.5
+Bran|6324.3|-5399.0
+#castel|7198.7|-5838.7

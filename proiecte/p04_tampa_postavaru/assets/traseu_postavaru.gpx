@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="WebGL3D make_assets.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Poiana Brasov - Cristianul Mare - Postavaru</name>
+    <trkseg>
+      <trkpt lat="45.595500" lon="25.554500"></trkpt>
+      <trkpt lat="45.592000" lon="25.554000"></trkpt>
+      <trkpt lat="45.589000" lon="25.556000"></trkpt>
+      <trkpt lat="45.586000" lon="25.555000"></trkpt>
+      <trkpt lat="45.583000" lon="25.556500"></trkpt>
+      <trkpt lat="45.580000" lon="25.555500"></trkpt>
+      <trkpt lat="45.577000" lon="25.557500"></trkpt>
+      <trkpt lat="45.574000" lon="25.558000"></trkpt>
+      <trkpt lat="45.570900" lon="25.559700"></trkpt>
+      <trkpt lat="45.569500" lon="25.562000"></trkpt>
+      <trkpt lat="45.567500" lon="25.564500"></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

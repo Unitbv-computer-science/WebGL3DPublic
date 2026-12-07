@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generat de tools/generate_vs.py. Nu editati de mana. -->
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{DC14ADA8-51B6-5EC8-A037-0772F2AB1D67}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+    <ProjectName>p05_batalie_spatiala</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <LabTarget>p05_batalie_spatiala</LabTarget>
+  </PropertyGroup>
+  <Import Project="WebGL3D.props" />
+  <ItemGroup>
+    <ClCompile Include="..\proiecte\p05_batalie_spatiala\starter\main.cpp" />
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\noise3.glsl" />
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\planet.frag" />
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\planet.vert" />
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\space.frag" />
+    <None Include="..\proiecte\p05_batalie_spatiala\starter\shaders\space.vert" />
+    <None Include="..\proiecte\p05_batalie_spatiala\README.md" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
